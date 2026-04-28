@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="200dp"
+    android:viewportWidth="240"
+    android:viewportHeight="200">
+
+    <!-- Pantalla del portátil -->
+    <path
+        android:fillColor="#1D3557"
+        android:pathData="M30,20 L210,20 Q220,20 220,30 L220,140 Q220,150 210,150 L30,150 Q20,150 20,140 L20,30 Q20,20 30,20 Z" />
+
+    <!-- Marco interior de la pantalla -->
+    <path
+        android:fillColor="#A8DADC"
+        android:pathData="M36,28 L204,28 L204,142 L36,142 Z" />
+
+    <path
+        android:fillColor="#0D1B2A"
+        android:pathData="M40,32 L200,32 L200,138 L40,138 Z" />
+    <path
+        android:strokeColor="#A8DADC"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M52,55 L100,55" />
+    <path
+        android:strokeColor="#E63946"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M52,68 L130,68" />
+    <path
+        android:strokeColor="#A8DADC"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M60,81 L115,81" />
+    <path
+        android:strokeColor="#FFD166"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M52,94 L140,94" />
+    <path
+        android:strokeColor="#A8DADC"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M60,107 L108,107" />
+    <path
+        android:strokeColor="#E63946"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"
+        android:pathData="M52,120 L125,120" />
+
+    <path
+        android:fillColor="#A8DADC"
+        android:pathData="M128,55 L134,55 L134,62 L128,62 Z" />
+
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M95,150 L145,150 L145,155 L95,155 Z" />
+
+    <path
+        android:fillColor="#1D3557"
+        android:pathData="M5,155 L235,155 Q240,155 240,160 L240,175 Q240,180 235,180 L5,180 Q0,180 0,175 L0,160 Q0,155 5,155 Z" />
+
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M98,161 L142,161 Q145,161 145,164 L145,174 Q145,177 142,177 L98,177 Q95,177 95,174 L95,164 Q95,161 98,161 Z" />
+
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M12,161 L22,161 L22,166 L12,166 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M25,161 L35,161 L35,166 L25,166 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M38,161 L48,161 L48,166 L38,166 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M51,161 L61,161 L61,166 L51,166 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M64,161 L74,161 L74,166 L64,166 Z" />
+
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M165,161 L175,161 L175,166 L165,166 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M178,161 L188,161 L188,166 L178,166 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M191,161 L201,161 L201,166 L191,166 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M204,161 L214,161 L214,166 L204,166 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M217,161 L227,161 L227,166 L217,166 Z" />
+
+    <!-- Segunda fila de teclas -->
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M12,169 L22,169 L22,174 L12,174 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M25,169 L35,169 L35,174 L25,174 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M38,169 L48,169 L48,174 L38,174 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M51,169 L61,169 L61,174 L51,174 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M64,169 L74,169 L74,174 L64,174 Z" />
+
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M165,169 L175,169 L175,174 L165,174 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M178,169 L188,169 L188,174 L178,174 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M191,169 L201,169 L201,174 L191,174 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M204,169 L214,169 L214,174 L204,174 Z" />
+    <path
+        android:fillColor="#457B9D"
+        android:pathData="M217,169 L227,169 L227,174 L217,174 Z" />
+
+    <!-- Etiqueta de precio en pantalla -->
+    <path
+        android:fillColor="#E63946"
+        android:pathData="M150,45 L196,45 Q200,45 200,49 L200,60 Q200,64 196,64 L150,64 Q146,64 146,60 L146,49 Q146,45 150,45 Z" />
+
+</vector>
+

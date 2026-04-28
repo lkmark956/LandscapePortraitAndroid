@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Layout VERTICAL (Portrait) — res/layout/activity_main.xml
+    El usuario hace scroll: imagen grande → nombre/precio → descripción → botón Comprar.
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondoPantalla"
+    tools:context=".ActividadPrincipal">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ── Imagen del producto ── -->
+        <ImageView
+            android:id="@+id/imagenProducto"
+            android:layout_width="match_parent"
+            android:layout_height="260dp"
+            android:contentDescription="@string/descripcion_imagen"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_producto"
+            android:background="@color/fondoTarjeta"
+            android:padding="16dp" />
+
+        <!-- ── Tarjeta de información ── -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="6dp"
+            app:cardBackgroundColor="@color/fondoTarjeta">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Nombre del producto -->
+                <TextView
+                    android:id="@+id/textoNombreProducto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/textoTitulo"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:text="@string/nombre_producto_ejemplo" />
+
+                <!-- Precio -->
+                <TextView
+                    android:id="@+id/textoPrecioProducto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/colorPrecio"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:text="@string/precio_ejemplo" />
+
+                <!-- Separador visual -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="@color/separador" />
+
+                <!-- Descripción del producto -->
+                <TextView
+                    android:id="@+id/textoDescripcionProducto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/textoDescripcion"
+                    android:textSize="15sp"
+                    android:lineSpacingMultiplier="1.4"
+                    android:text="@string/descripcion_ejemplo" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ── Botón Comprar ── -->
+        <Button
+            android:id="@+id/botonComprar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"
+            android:backgroundTint="@color/colorBoton"
+            android:text="@string/texto_boton_comprar"
+            android:textColor="@color/blanco"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:stateListAnimator="@null" />
+
+    </LinearLayout>
+</ScrollView>
+

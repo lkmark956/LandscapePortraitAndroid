@@ -1,0 +1,34 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color blanco
+color colorBoton
+color colorPrecio
+color fondoPantalla
+color fondoTarjeta
+color purple_200
+color purple_500
+color purple_700
+color separador
+color teal_200
+color teal_700
+color textoDescripcion
+color textoTitulo
+color white
+drawable ic_producto
+id botonComprar
+id imagenProducto
+id textoDescripcionProducto
+id textoNombreProducto
+id textoPrecioProducto
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string descripcion_ejemplo
+string descripcion_imagen
+string mensaje_compra
+string nombre_app
+string nombre_producto_ejemplo
+string precio_ejemplo
+string texto_boton_comprar
+style Tema.LandscapePortrait

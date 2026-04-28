@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-    Icono vectorial de un portátil / laptop que representa el producto de la ficha.
--->
+
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="240dp"
     android:height="200dp"
@@ -18,12 +16,9 @@
         android:fillColor="#A8DADC"
         android:pathData="M36,28 L204,28 L204,142 L36,142 Z" />
 
-    <!-- Pantalla encendida (fondo azul oscuro) -->
     <path
         android:fillColor="#0D1B2A"
         android:pathData="M40,32 L200,32 L200,138 L40,138 Z" />
-
-    <!-- Código / líneas en pantalla -->
     <path
         android:strokeColor="#A8DADC"
         android:strokeWidth="3"
@@ -55,27 +50,22 @@
         android:fillColor="#00000000"
         android:pathData="M52,120 L125,120" />
 
-    <!-- Cursor parpadeante -->
     <path
         android:fillColor="#A8DADC"
         android:pathData="M128,55 L134,55 L134,62 L128,62 Z" />
 
-    <!-- Bisagra -->
     <path
         android:fillColor="#457B9D"
         android:pathData="M95,150 L145,150 L145,155 L95,155 Z" />
 
-    <!-- Base del portátil (teclado) -->
     <path
         android:fillColor="#1D3557"
         android:pathData="M5,155 L235,155 Q240,155 240,160 L240,175 Q240,180 235,180 L5,180 Q0,180 0,175 L0,160 Q0,155 5,155 Z" />
 
-    <!-- Touchpad -->
     <path
         android:fillColor="#457B9D"
         android:pathData="M98,161 L142,161 Q145,161 145,164 L145,174 Q145,177 142,177 L98,177 Q95,177 95,174 L95,164 Q95,161 98,161 Z" />
 
-    <!-- Teclas simuladas (filas) -->
     <path
         android:fillColor="#457B9D"
         android:pathData="M12,161 L22,161 L22,166 L12,166 Z" />

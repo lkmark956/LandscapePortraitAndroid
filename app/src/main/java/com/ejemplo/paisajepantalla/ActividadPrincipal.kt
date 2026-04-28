@@ -7,13 +7,9 @@ import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 
-/**
- * Actividad principal que muestra la ficha de un producto.
- * Los mismos IDs funcionan tanto en portrait como en landscape.
- */
+
 class ActividadPrincipal : AppCompatActivity() {
 
-    // Referencias a las vistas (IDs idénticos en ambos layouts)
     private lateinit var imagenProducto: ImageView
     private lateinit var textoNombreProducto: TextView
     private lateinit var textoPrecioProducto: TextView
@@ -23,11 +19,11 @@ class ActividadPrincipal : AppCompatActivity() {
     // Datos del producto (simulados)
     private val nombreProducto = "Portátil ProMax 15"
     private val precioProducto = "€ 1.299,99"
-    private val descripcionProducto =
-        "Procesador Intel Core i9 de 13ª generación, 32 GB RAM DDR5, " +
+    private val descripcionProducto: String =
+        "Procesador Intel Core i9 de 13.ª generación, 32 GB RAM DDR5, " +
         "SSD NVMe 1 TB, pantalla OLED 15,6\" 4K. " +
         "Batería de 86 Wh con autonomía de hasta 12 horas. " +
-        "Incluye teclado retroiluminado y lector de huella dactilar."
+        "Teclado retroiluminado y lector de huella dactilar integrado."
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -38,7 +34,6 @@ class ActividadPrincipal : AppCompatActivity() {
         configurarBotonComprar()
     }
 
-    /** Enlaza las variables con las vistas del layout activo (portrait o landscape). */
     private fun inicializarVistas() {
         imagenProducto        = findViewById(R.id.imagenProducto)
         textoNombreProducto   = findViewById(R.id.textoNombreProducto)
@@ -47,7 +42,6 @@ class ActividadPrincipal : AppCompatActivity() {
         botonComprar          = findViewById(R.id.botonComprar)
     }
 
-    /** Rellena las vistas con la información del producto. */
     private fun cargarDatosProducto() {
         imagenProducto.setImageResource(R.drawable.ic_producto)
         textoNombreProducto.text   = nombreProducto
@@ -55,7 +49,6 @@ class ActividadPrincipal : AppCompatActivity() {
         textoDescripcionProducto.text = descripcionProducto
     }
 
-    /** Configura el listener del botón de compra. */
     private fun configurarBotonComprar() {
         botonComprar.setOnClickListener {
             Toast.makeText(

@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
     Layout VERTICAL (Portrait) — res/layout/activity_main.xml
-    El usuario hace scroll: primero la imagen, luego título/precio y al final el botón.
+    El usuario hace scroll: imagen grande → nombre/precio → descripción → botón Comprar.
 -->
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -29,7 +30,6 @@
 
         <!-- ── Tarjeta de información ── -->
         <androidx.cardview.widget.CardView
-            xmlns:app="http://schemas.android.com/apk/res-auto"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
