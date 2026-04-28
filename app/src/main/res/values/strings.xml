@@ -1,0 +1,10 @@
+<resources>
+    <string name="nombre_app">LandscapePortrait</string>
+    <string name="nombre_producto_ejemplo">Portátil ProMax 15</string>
+    <string name="precio_ejemplo">€ 1.299,99</string>
+    <string name="descripcion_ejemplo">Procesador Intel Core i9 de 13.ª generación, 32 GB RAM DDR5, SSD NVMe 1 TB, pantalla OLED 15,6\" 4K. Batería de 86 Wh con autonomía de hasta 12 horas. Teclado retroiluminado y lector de huella dactilar integrado.</string>
+    <string name="texto_boton_comprar">🛒  Comprar ahora</string>
+    <string name="descripcion_imagen">Imagen del producto</string>
+    <string name="mensaje_compra">¡%1$s añadido al carrito!</string>
+</resources>
+
